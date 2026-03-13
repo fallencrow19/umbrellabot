@@ -1,0 +1,7 @@
+aiogram==3.4.1
+sqlalchemy==2.0.30
+asyncpg==0.29.0
+beautifulsoup4==4.12.3
+aiohttp==3.9.5
+lxml==5.2.2
+python-dotenv==1.0.1
